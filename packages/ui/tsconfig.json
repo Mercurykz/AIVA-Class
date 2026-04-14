@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.json",
+  "references": [
+    { "path": "../utils" }
+  ],
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "components",
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "jsx": "react-jsx",
+    "baseUrl": "../../",
+    "paths": {
+      "@utils/*": ["../../utils/dist/*", "../../utils/dist/index"]
+    }
+  },
+  "include": ["components/**/*"]
+}

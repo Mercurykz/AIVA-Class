@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "moduleResolution": "nodenext",
+    "paths": {
+      "@ui": ["../../packages/ui/components/index"],
+      "@ui/*": ["../../packages/ui/components/*"],
+      "@utils": ["../../packages/utils/dist/index"],
+      "@utils/*": ["../../packages/utils/dist/*"]
+    },
+    "module": "NodeNext"
+  },
+  "include": [
+    "app/**/*",
+    "../../packages/ui/components/**/*"
+  ]
+}

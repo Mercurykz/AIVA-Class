@@ -1,0 +1,4 @@
+
+  content!: string;
+  date!: string;
+}
